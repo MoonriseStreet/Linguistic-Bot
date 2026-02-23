@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+.env
+*.pyc
+.cursor
+sources_raw
+sources
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm

@@ -1,0 +1,19 @@
+{
+  "Old Testament": {
+    "Torah": ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"],
+    "Historical": ["Joshua", "Judges", "Ruth", "1 Samuel", "2 Samuel", "1 Kings", "2 Kings", "1 Chronicles", "2 Chronicles", "Ezra", "Nehemiah", "Esther"],
+    "Wisdom": ["Job", "Psalms", "Proverbs", "Ecclesiastes", "Song of Songs"],
+    "MajorProphets": ["Isaiah", "Jeremiah", "Lamentations", "Ezekiel", "Daniel"],
+    "MinorProphets": ["Hosea", "Joel", "Amos", "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah", "Malachi"]
+  },
+  "New Testament": {
+    "Gospels": ["Matthew", "Mark", "Luke", "John"],
+    "Acts": ["Acts"],
+    "PaulineEpistles": ["Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians", "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon"],
+    "GeneralEpistles": ["Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude"],
+    "Revelation": ["Revelation"]
+  },
+  "Deuterocanonical": {
+    "Books": ["Tobit", "Judith", "1 Maccabees", "2 Maccabees", "3 Maccabees", "Wisdom", "Sirach", "Baruch", "1 Esdras", "2 Esdras", "Prayer of Manasseh", "Song of the Three Children", "Susanna", "Bel and the Dragon"]
+  }
+}
